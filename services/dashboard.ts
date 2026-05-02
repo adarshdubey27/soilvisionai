@@ -1,0 +1,16 @@
+export const getSoilSummary = (data: any) => {
+  let score = 0;
+
+  if (data.nitrogen > 50) score += 30;
+  else score += 10;
+
+  if (data.phosphorus > 40) score += 30;
+  else score += 10;
+
+  if (data.potassium > 40) score += 30;
+  else score += 10;
+
+  if (data.ph > 6 && data.ph < 7.5) score += 10;
+
+  return score;
+};
