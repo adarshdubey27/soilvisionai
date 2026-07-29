@@ -309,7 +309,7 @@ Planned improvements include:
 
 **Developed By**
 
-Adarsh Dubey
+Adarsh Dubey &
 Vijay Gaud
 
 **Project Guide**
